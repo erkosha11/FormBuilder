@@ -1,0 +1,56 @@
+.row {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  padding: 12px;
+}
+.rowError {
+  border-color: #ffccc7;
+  box-shadow: 0 0 0 2px rgba(255, 77, 79, 0.1);
+}
+
+.inner {
+  width: 100%;
+}
+.handle {
+  cursor: grab;
+  padding: 4px 6px;
+  color: #999;
+}
+
+.collapsed {
+  padding: 10px 12px;
+}
+.collapsedContent {
+  width: 100%;
+}
+.label {
+  font-weight: 600;
+}
+.typeChip :global(.ant-tag) {
+  background: #f2f4f7;
+  border: none;
+  color: #6b7280;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.editContent {
+  flex: 1;
+}
+
+.metaBottom {
+  margin-top: 8px;
+}
+.labelInput {
+  min-width: 200px;
+}
+.editActions {
+  margin-left: auto;
+}
+
+.errors {
+  margin: 8px 0 0;
+  color: #ff4d4f;
+  padding-left: 18px;
+}

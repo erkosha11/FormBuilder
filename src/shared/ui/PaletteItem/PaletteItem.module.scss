@@ -1,0 +1,27 @@
+.item {
+  background-color: var(--card-bg, #fff);
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+}
+
+.typeIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--card-chip-bg, rgba(0, 0, 0, 0.06));
+  font-size: 16px;
+}
+
+.texts {
+  line-height: 1;
+}
+.title {
+  margin: 0;
+}
+.subtitle {
+  margin: 0;
+}
